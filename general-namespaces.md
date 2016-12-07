@@ -1,4 +1,4 @@
-# Common
+# General
 
 <table>
 <tbody>
